@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+# Añade aquí el paquete oficial de Groq cuando lo tengas (por ejemplo: groq)
+requests
